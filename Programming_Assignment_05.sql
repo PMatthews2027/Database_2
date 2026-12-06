@@ -1,8 +1,8 @@
 USE ski_resort;
 
 -- Paullenne Matthews
--- CSC6302
--- 12-02-26 
+--  CSC6302 
+-- 12-02-26
 
 DELIMITER $$
 

@@ -14,7 +14,7 @@ The project includes a Python database setup script, a SQL script containing fun
 
 This Python script connects to MySQL using MySQL Connector/Python. It creates the ski_resort database, creates 13 tables, inserts sample records, verifies the number of records in each table, and displays customer pass information. Before running the script,  I replace YOUR_MYSQL_PASSWORD with my MySQL password.
 
-**`2. PMatthews_Programming_Project_5_Simple.sql`**
+**`2. Programming_Assignment_05.sql`**
 
 This SQL script adds five functions and six stored procedures to the ski_resort database.
 
@@ -35,7 +35,7 @@ This SQL script adds five functions and six stored procedures to the ski_resort 
 
 The SQL script also includes SELECT statements and CALL statements to test the functions and reports. Example procedure calls are included as comments.
 
-**`3. program5_EER Diagram.pdf`**
+**`3. program5_EER Diagram.pdf **
 
 This PDF contains the EER diagram for the ski_resort database. It shows the 13 tables, their columns, primary keys, foreign keys, and relationships.
 

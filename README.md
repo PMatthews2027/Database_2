@@ -35,7 +35,7 @@ This SQL script adds five functions and six stored procedures to the ski_resort 
 
 The SQL script also includes SELECT statements and CALL statements to test the functions and reports. Example procedure calls are included as comments.
 
-**`3. program5_EER Diagram.pdf **
+**`3. program5_EER Diagram.pdf`**
 
 This PDF contains the EER diagram for the ski_resort database. It shows the 13 tables, their columns, primary keys, foreign keys, and relationships.
 
